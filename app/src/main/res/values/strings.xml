@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">IP Watch Widget</string>
+    <string name="widget_description">Внешний IP, город, страна, VPN и Proxy</string>
+</resources>
